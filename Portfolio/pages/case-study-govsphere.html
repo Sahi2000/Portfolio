@@ -1,0 +1,179 @@
+<!-- Case Study Hero -->
+<section class="section animate-fade-up" style="padding-top: 4rem;">
+  <div style="margin-bottom: 2.5rem;">
+    <a href="#/projects" class="btn btn-secondary" style="margin-bottom: 2rem; padding: 0.5rem 1rem; font-size: 0.8rem;">&larr; Back to Projects</a>
+    <div class="badge" style="margin-bottom: 1.5rem;">WordPress Development Case Study</div>
+    <h1 class="gradient-text" style="font-size: var(--font-size-hero); line-height: 1.05; letter-spacing: -0.04em; margin-bottom: 1.5rem;">
+      GovSphere Services
+    </h1>
+    <h2 style="font-size: var(--font-size-title); color: var(--text-secondary); font-weight: 400; max-width: 800px; line-height: 1.4; margin-bottom: 3rem;">
+      Architecting a modern, highly secure, and fully accessible multi-site WordPress platform for a national government services directory, supporting millions of citizens.
+    </h2>
+  </div>
+
+  <!-- Hero Image -->
+  <div class="card" style="padding: 0; overflow: hidden; margin-bottom: var(--spacing-lg);">
+    <img src="assets/govsphere_mockup.png" alt="GovSphere Desktop Portal Layout Mockup" style="width: 100%; aspect-ratio: 16/7; object-fit: cover;">
+  </div>
+
+  <!-- Project Specs -->
+  <div class="grid-4 card" style="padding: 2.5rem; margin-bottom: var(--spacing-lg);">
+    <div>
+      <h4 style="font-size: 0.9rem; color: var(--text-tertiary); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.5rem;">Role</h4>
+      <p style="font-size: 1.05rem; font-weight: 500; color: var(--text-primary);">Lead WP Architect & Developer</p>
+    </div>
+    <div style="border-inline-start: 1px solid var(--border-subtle); padding-inline-start: 1.5rem;">
+      <h4 style="font-size: 0.9rem; color: var(--text-tertiary); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.5rem;">Duration</h4>
+      <p style="font-size: 1.05rem; font-weight: 500; color: var(--text-primary);">8 Months (2024)</p>
+    </div>
+    <div style="border-inline-start: 1px solid var(--border-subtle); padding-inline-start: 1.5rem;">
+      <h4 style="font-size: 0.9rem; color: var(--text-tertiary); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.5rem;">Stack</h4>
+      <p style="font-size: 1.05rem; font-weight: 500; color: var(--text-primary);">PHP, React, WordPress Core, SQL</p>
+    </div>
+    <div style="border-inline-start: 1px solid var(--border-subtle); padding-inline-start: 1.5rem;">
+      <h4 style="font-size: 0.9rem; color: var(--text-tertiary); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.5rem;">Audits</h4>
+      <p style="font-size: 1.05rem; font-weight: 500; color: var(--text-primary);">WCAG 2.1 AAA & OWASP Top 10</p>
+    </div>
+  </div>
+</section>
+
+<!-- Overview & Problem -->
+<section class="section animate-fade-up">
+  <div class="grid-2" style="gap: 4rem;">
+    <div>
+      <span class="section-tag">Overview</span>
+      <h3 style="font-size: var(--font-size-title); margin-bottom: 1.5rem;">The Challenge</h3>
+      <p style="margin-bottom: 1rem;">
+        The Ministry of technology needed a complete overhaul of their citizen services directory. The legacy infrastructure consisted of 14 disjointed websites managed by different departments. This resulted in fragmented branding, high maintenance overheads, database vulnerabilities, and an completely inaccessible user interface.
+      </p>
+      <p>
+        My task was to design and build a unified multisite WordPress infrastructure that consolidated all departments into a single admin panel, while giving editors the power to compose accessible pages.
+      </p>
+    </div>
+    <div>
+      <span class="section-tag" style="color: #EF4444;">The Audit Findings</span>
+      <h3 style="font-size: var(--font-size-title); margin-bottom: 1.5rem;">Accessibility & Performance Barriers</h3>
+      <p style="margin-bottom: 1rem;">
+        An initial audit showed severe barriers: no support for screen readers, keyboard navigation trap states inside form modules, and page load speeds exceeding 7.2 seconds due to unoptimized assets and bloated plug-in architectures.
+      </p>
+      <p style="font-weight: 500; color: var(--text-primary);">
+        "45% of users with assistive technologies could not complete basic passport renewal checks online." — Auditing report.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Block Architecture & Performance -->
+<section class="section animate-fade-up">
+  <div class="card" style="padding: 4rem 3rem;">
+    <div class="grid-2" style="gap: 4rem; align-items: flex-start;">
+      <div>
+        <span class="section-tag">Theme Architecture</span>
+        <h3 style="font-size: var(--font-size-title); margin-bottom: 1.5rem;">Headless Gutenberg Blocks</h3>
+        <p style="margin-bottom: 1rem;">
+          To enforce structural design systems and semantic styling guidelines, I developed a custom parent theme and engineered custom Gutenberg blocks using React inside the block editor. 
+        </p>
+        <p style="color: var(--text-secondary);">
+          These blocks restrict inline styling modifications, enforcing color systems, margins, and standard heading tags (`h2`, `h3` hierarchy) programmatically. Editors simply compose pages, and the theme takes care of accessibility compliance.
+        </p>
+      </div>
+      <div>
+        <span class="section-tag">Performance engineering</span>
+        <h3 style="font-size: var(--font-size-title); margin-bottom: 1.5rem;">Core Web Vitals Optimization</h3>
+        <p style="margin-bottom: 1rem;">
+          We eliminated heavy site builder plug-ins and unnecessary database queries. Implemented advanced object caching (Redis), optimized the database schema, deferred non-critical JavaScript execution, and optimized images using modern AVIF formats.
+        </p>
+        <p style="color: var(--text-tertiary);">
+          Resulting in a 90% drop in Largest Contentful Paint (LCP) speeds and a perfect PageSpeed score.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Technical Challenges -->
+<section class="section animate-fade-up">
+  <div class="section-header">
+    <span class="section-tag">Challenges & Solutions</span>
+    <h2 class="section-title">Technical Challenges</h2>
+  </div>
+
+  <div class="grid-3" style="gap: 2rem;">
+    <div class="card" style="padding: 2rem;">
+      <h4 style="font-size: 1.15rem; margin-bottom: 0.5rem; color: var(--text-primary);">01 / Multi-Dept Content sync</h4>
+      <p style="font-size: 0.9rem; margin-bottom: 1rem; color: var(--text-secondary);">Departments needed isolated editing controls but unified global search.</p>
+      <p style="font-size: 0.85rem; color: var(--text-tertiary);"><strong>Solution:</strong> Configured a WordPress multisite network with custom REST API hooks and a shared Elasticsearch index.</p>
+    </div>
+    <div class="card" style="padding: 2rem;">
+      <h4 style="font-size: 1.15rem; margin-bottom: 0.5rem; color: var(--text-primary);">02 / Legacy Data migration</h4>
+      <p style="font-size: 0.9rem; margin-bottom: 1rem; color: var(--text-secondary);">Migrating 8,000+ public documents without breaking SEO redirects.</p>
+      <p style="font-size: 0.85rem; color: var(--text-tertiary);"><strong>Solution:</strong> Wrote custom PHP migration scripts mapping relational SQL data directly to modern Gutenberg block formats.</p>
+    </div>
+    <div class="card" style="padding: 2rem;">
+      <h4 style="font-size: 1.15rem; margin-bottom: 0.5rem; color: var(--text-primary);">03 / High Traffic stability</h4>
+      <p style="font-size: 0.9rem; margin-bottom: 1rem; color: var(--text-secondary);">Platform needed to handle 100k+ concurrent visits during public announcements.</p>
+      <p style="font-size: 0.85rem; color: var(--text-tertiary);"><strong>Solution:</strong> Built a headless frontend stack utilizing CDN static caching and local reverse proxies.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Impact & Metrics -->
+<section class="section animate-fade-up">
+  <div class="card" style="background: radial-gradient(circle at top right, rgba(255,255,255,0.05) 0%, transparent 60%), var(--surface-glass); padding: 4rem 3rem;">
+    <span class="section-tag">Impact Metrics</span>
+    <h2 style="font-size: var(--font-size-section); margin-bottom: 2rem;">Outcome Summary</h2>
+    <div class="grid-3" style="gap: 2rem; text-align: center;">
+      <div>
+        <div style="font-size: 4rem; font-weight: 700; color: var(--text-primary); line-height: 1; margin-bottom: 0.5rem;">0.8s</div>
+        <h4 style="font-size: 1.1rem; margin-bottom: 0.5rem;">Average LCP Speed</h4>
+        <p style="font-size: 0.9rem; color: var(--text-tertiary);">Down from a legacy 7.2 seconds average speed score.</p>
+      </div>
+      <div style="border-inline-start: 1px solid var(--border-subtle);">
+        <div style="font-size: 4rem; font-weight: 700; color: var(--text-primary); line-height: 1; margin-bottom: 0.5rem;">95%</div>
+        <h4 style="font-size: 1.1rem; margin-bottom: 0.5rem;">Editorial Efficiency</h4>
+        <p style="font-size: 0.9rem; color: var(--text-tertiary);">Reduction in page creation time using custom atomic blocks.</p>
+      </div>
+      <div style="border-inline-start: 1px solid var(--border-subtle);">
+        <div style="font-size: 4rem; font-weight: 700; color: var(--text-primary); line-height: 1; margin-bottom: 0.5rem;">14 &rarr; 1</div>
+        <h4 style="font-size: 1.1rem; margin-bottom: 0.5rem;">Unified Domain</h4>
+        <p style="font-size: 0.9rem; color: var(--text-tertiary);">Consolidated multiple sites into a secure multisite network.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Related Projects -->
+<section class="section animate-fade-up">
+  <div class="section-header">
+    <span class="section-tag">Previous Project</span>
+    <h2 class="section-title">Related Case Studies</h2>
+  </div>
+
+  <div class="grid-2">
+    <div class="card" style="padding: 0; display: flex; flex-direction: column;">
+      <div style="aspect-ratio: 16/10; overflow: hidden; background-color: #121212;">
+        <img src="assets/aura_banking_mockup.png" alt="Aura Bank Mobile app mockup screenshot" style="width: 100%; height: 100%; object-fit: cover;">
+      </div>
+      <div style="padding: 2rem;">
+        <span class="badge" style="margin-bottom: 0.75rem;">UI/UX Design</span>
+        <h4 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Aura Bank Mobile Application</h4>
+        <p style="font-size: 0.9rem; margin-bottom: 1.5rem;">Next-gen banking dashboard, redesigned for security and ease.</p>
+        <a href="#/case-study-aura" class="btn btn-secondary" style="width: 100%;">View Case Study</a>
+      </div>
+    </div>
+    
+    <div class="card" style="padding: 2rem; display: flex; flex-direction: column; justify-content: center; text-align: center;">
+      <h4 style="font-size: 1.25rem; margin-bottom: 1rem;">Have a project in mind?</h4>
+      <p style="margin-bottom: 2rem; font-size: 0.95rem;">Let's align your product's UX with modern business goals.</p>
+      <a href="#/contact" class="btn btn-primary" style="align-self: center;">Let's Talk &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<!-- Minimal Footer -->
+<footer class="footer" style="padding: 4rem 2rem 2.5rem; background-color: var(--bg-primary);">
+  <div class="footer-bottom" style="border-top: 1px solid var(--border-subtle); padding-top: 2rem;">
+    <p>&copy; 2026 Sahasri Wijerathna. All rights reserved.</p>
+    <p><a href="#/projects" style="text-decoration: underline;">Back to Projects</a></p>
+  </div>
+</footer>

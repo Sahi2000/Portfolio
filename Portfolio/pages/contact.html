@@ -1,0 +1,114 @@
+<section class="section animate-fade-up" style="padding-top: 4rem;">
+  <div class="grid-2" style="gap: 4rem;">
+    
+    <!-- Contact Info / Details -->
+    <div>
+      <span class="section-tag">Let's Connect</span>
+      <h1 class="gradient-text" style="font-size: var(--font-size-section); margin-bottom: 1.5rem; line-height: 1.15;">
+        Start a Project Conversation
+      </h1>
+      <p style="font-size: 1.15rem; line-height: 1.6; margin-bottom: 2rem;">
+        Have an upcoming product redesign, design system build, or custom enterprise WordPress project? Fill out the form, or reach out directly via email.
+      </p>
+
+      <!-- Details List -->
+      <div style="display: flex; flex-direction: column; gap: 2rem; margin-bottom: 3rem;">
+        <div style="display: flex; gap: 1rem; align-items: flex-start;">
+          <div style="font-size: 1.5rem; background: rgba(255, 255, 255, 0.03); padding: 0.5rem; border-radius: 8px; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center;">✉️</div>
+          <div>
+            <h4 style="font-size: 0.9rem; color: var(--text-tertiary); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.25rem;">Email Address</h4>
+            <a href="mailto:sahasri.designer@example.com" style="font-size: 1.1rem; font-weight: 500; text-decoration: underline;">sahasri.designer@example.com</a>
+          </div>
+        </div>
+
+        <div style="display: flex; gap: 1rem; align-items: flex-start;">
+          <div style="font-size: 1.5rem; background: rgba(255, 255, 255, 0.03); padding: 0.5rem; border-radius: 8px; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center;">📍</div>
+          <div>
+            <h4 style="font-size: 0.9rem; color: var(--text-tertiary); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.25rem;">Location & Timezone</h4>
+            <p style="font-size: 1.1rem; font-weight: 500;">Sri Lanka (UTC+5:30) • Remote Worldwide</p>
+          </div>
+        </div>
+
+        <div style="display: flex; gap: 1rem; align-items: flex-start;">
+          <div style="font-size: 1.5rem; background: rgba(255, 255, 255, 0.03); padding: 0.5rem; border-radius: 8px; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center;">🔗</div>
+          <div>
+            <h4 style="font-size: 0.9rem; color: var(--text-tertiary); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.25rem;">Professional Networks</h4>
+            <div style="display: flex; gap: 1rem; font-weight: 500; font-size: 1.05rem;">
+              <a href="https://linkedin.com" target="_blank" rel="noopener" style="text-decoration: underline;">LinkedIn</a>
+              <a href="https://read.cv" target="_blank" rel="noopener" style="text-decoration: underline;">Read.cv</a>
+              <a href="https://behance.net" target="_blank" rel="noopener" style="text-decoration: underline;">Behance</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Form Card -->
+    <div class="card" style="padding: 3rem 2.5rem;">
+      <!-- Success Message (Initially Hidden) -->
+      <div id="form-success-msg" style="display: none; text-align: center; padding: 2rem 0;" tabindex="-1">
+        <div style="font-size: 3rem; margin-bottom: 1rem;">🎉</div>
+        <h3 style="font-size: 1.5rem; margin-bottom: 0.75rem; color: var(--text-primary);">Message Sent!</h3>
+        <p style="color: var(--text-secondary); font-size: 0.95rem; max-width: 320px; margin: 0 auto;">
+          Thank you for reaching out, Sahasri. I've received your query and will reply within 24 business hours.
+        </p>
+      </div>
+
+      <!-- Contact Form -->
+      <form id="portfolio-contact-form" novalidate>
+        <div class="form-group">
+          <label class="form-label" for="contact-name">Full Name *</label>
+          <input type="text" id="contact-name" name="name" class="form-control" placeholder="e.g. Alex Bennett" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="contact-email">Email Address *</label>
+          <input type="email" id="contact-email" name="email" class="form-control" placeholder="e.g. alex@company.com" required>
+        </div>
+
+        <div class="grid-2" style="gap: 1.5rem; margin-bottom: 0;">
+          <div class="form-group">
+            <label class="form-label" for="contact-company">Company Name</label>
+            <input type="text" id="contact-company" name="company" class="form-control" placeholder="e.g. Acme Corp">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="contact-project-type">Project Type *</label>
+            <select id="contact-project-type" name="project_type" class="form-control" required style="background-color: #171717;">
+              <option value="" disabled selected>Select an option</option>
+              <option value="ui_ux">UI/UX Design</option>
+              <option value="wordpress">WordPress Development</option>
+              <option value="design_system">Design System Architect</option>
+              <option value="audit">Accessibility / Speed Audit</option>
+              <option value="other">Other / Consultancy</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Budget Slider (UX improvement) -->
+        <div class="form-group slider-container" style="margin-bottom: 2.5rem;">
+          <div class="slider-info">
+            <label class="form-label" for="budget">Approximate Budget Range</label>
+            <span id="budget-value" style="font-weight: 600; color: var(--text-primary);">$25,000 - $30,000</span>
+          </div>
+          <input type="range" id="budget" name="budget" min="10" max="50" step="5" value="25" class="range-slider">
+        </div>
+
+        <div class="form-group" style="margin-bottom: 2.5rem;">
+          <label class="form-label" for="contact-message">Project Description *</label>
+          <textarea id="contact-message" name="message" class="form-control" rows="4" placeholder="Tell me about your product requirements, constraints, timeline, etc." required style="resize: vertical;"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message &rarr;</button>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+<!-- Minimal Footer -->
+<footer class="footer" style="padding: 4rem 2rem 2.5rem; background-color: var(--bg-primary);">
+  <div class="footer-bottom" style="border-top: 1px solid var(--border-subtle); padding-top: 2rem;">
+    <p>&copy; 2026 Sahasri Wijerathna. All rights reserved.</p>
+    <p><a href="#/home" style="text-decoration: underline;">Back to Home</a></p>
+  </div>
+</footer>
